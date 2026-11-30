@@ -14,7 +14,7 @@ At Quandatics, I work on business transformation through an [internal CRM](https
 
 Earlier, as a Finance Analyst - Data Engineer Intern at Great Eastern Life Assurance, I worked on data pipelines using Hive SQL in Apache Zeppelin.
 
-At Monash University Malaysia, I research wastewater treatment plant prediction using RNNs, Transformers, and Markov chain methods. This includes the [Monash Water Platform](https://jienweng.github.io/projects/monash-water/), CitizenFlood Android app, and operator dashboard. My other research interests include multi-agent reinforcement learning, market microstructure, and quantitative finance.
+From Dec 2025 to Nov 2026, at Monash University Malaysia, I researched wastewater treatment plant prediction using RNNs, Transformers, and Markov chain methods. This includes the [Monash Water Platform](https://jienweng.github.io/projects/monash-water/), CitizenFlood Android app, and operator dashboard. My other research interests include multi-agent reinforcement learning, market microstructure, and quantitative finance.
 
 I also build [VideoFlow](https://jienweng.github.io/projects/videoflow/), a canvas-based AI video studio for web and desktop, and [Polymarket binary-pairs arbitrage](https://jienweng.github.io/projects/polyarb/), a Rust Polymarket arbitrage platform now in production.
 
@@ -32,7 +32,7 @@ For my experience and qualifications, see my [CV](https://jienweng.github.io/cv/
 
 ## Current focus
 
-[Now page](https://nownownow.com/about). Last updated November 12, 2026.
+[Now page](https://nownownow.com/about). Last updated November 30, 2026.
 
 **Product delivery.** At CryptoRails, I maintain the backlog and roadmap, define acceptance criteria, and coordinate engineering delivery for multi-chain payments and wallet infrastructure. My [payment lifecycle note](https://jienweng.github.io/notes/cryptorails-transaction-lifecycle/) explains the decisions behind that work.
 
@@ -40,13 +40,13 @@ For my experience and qualifications, see my [CV](https://jienweng.github.io/cv/
 
 **Teaching.** Separately, I teach and coach learners in data science and machine learning at Quandatics Academy. My [hands-on MLOps tutorial](https://jienweng.github.io/notes/intro-to-mlops-tutorial/) is one public teaching sample.
 
-**Research.** I am a Research Assistant at Monash University Malaysia, developing wastewater treatment plant prediction models with RNNs, Transformers, and Markov chain methods on time-series sensor data.
+**Research.** My research-assistant contract at Monash University Malaysia ended in Nov 2026. I worked on wastewater treatment plant prediction with RNNs, Transformers, and Markov chain methods on time-series sensor data.
 
 **Technical consulting.** Supporting ACTBuilder with technical documentation, a knowledge wiki, website maintenance, and Python environment setup.
 
 **Writing.** My [notes](https://jienweng.github.io/notes/) include a nine-part regression series, stochastic modelling, and product decisions. The [Fokker-Planck note](https://jienweng.github.io/notes/fokker_planck_sde/) connects stochastic differential equations with evolving probability distributions.
 
-**Projects.** [VideoFlow](https://jienweng.github.io/projects/videoflow/) is a canvas-based AI video studio for characters, scripts, scenes, image and video generation, and editing. [Polymarket binary-pairs arbitrage](https://jienweng.github.io/projects/polyarb/), my Rust Polymarket arbitrage platform, is in production. The [Monash Water Platform](https://jienweng.github.io/projects/monash-water/) connects CitizenFlood community reporting with wastewater monitoring.
+**Projects.** [VideoFlow](https://jienweng.github.io/projects/videoflow/) is a canvas-based AI video studio for characters, scripts, scenes, image and video generation, and editing. I run a live systematic trading strategy on Polymarket's 5-minute BTC, ETH and SOL markets. It replaced my earlier [Polymarket binary-pairs arbitrage](https://jienweng.github.io/projects/polyarb/) platform, which is now retired. The [Monash Water Platform](https://jienweng.github.io/projects/monash-water/) connects CitizenFlood community reporting with wastewater monitoring.
 
 ## Experience
 
@@ -80,7 +80,7 @@ Link: https://academy.quandatics.com
 
 ### Monash University Malaysia
 
-Dec 2025 - Present
+Dec 2025 - Nov 2026
 
 Research Assistant
 
