@@ -1,6 +1,6 @@
 +++
 title = "Now"
-description = "Current work in Web3 product delivery, CRM systems, data science teaching, VideoFlow, and Polymarket binary-pairs arbitrage."
+description = "Current work in Web3 product delivery, CRM systems, data science teaching, VideoFlow, and live systematic trading on Polymarket."
 updated = 2026-11-30
 +++
 
@@ -18,4 +18,4 @@ updated = 2026-11-30
 
 **Writing.** My [notes](@/notes/_index.md) include a nine-part regression series, stochastic modelling, and product decisions. The [Fokker-Planck note](@/notes/fokker_planck_sde.md) connects stochastic differential equations with evolving probability distributions.
 
-**Projects.** [VideoFlow](@/projects/videoflow.md) is a canvas-based AI video studio for characters, scripts, scenes, image and video generation, and editing. [Polymarket binary-pairs arbitrage](@/projects/polyarb.md), my Rust Polymarket arbitrage platform, is in production. The [Monash Water Platform](@/projects/monash-water.md) connects CitizenFlood community reporting with wastewater monitoring.
+**Projects.** [VideoFlow](@/projects/videoflow.md) is a canvas-based AI video studio for characters, scripts, scenes, image and video generation, and editing. I run a live systematic trading strategy on Polymarket's 5-minute BTC, ETH and SOL markets. It replaced my earlier [Polymarket binary-pairs arbitrage](@/projects/polyarb.md) platform, which is now retired. The [Monash Water Platform](@/projects/monash-water.md) connects CitizenFlood community reporting with wastewater monitoring.

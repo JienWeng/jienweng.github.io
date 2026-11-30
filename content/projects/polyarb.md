@@ -1,6 +1,6 @@
 +++
 title = "Polymarket binary-pairs arbitrage: Polymarket Arbitrage Platform in Rust"
-description = "A Rust Polymarket arbitrage platform in production, with fee-aware checks, exposure limits, paper trading, and an activity dashboard."
+description = "A retired Rust Polymarket arbitrage platform, with fee-aware checks, exposure limits, paper trading, and an activity dashboard."
 template = "project-detail.html"
 updated = 2026-11-12
 [extra]
@@ -8,9 +8,9 @@ project_id = "polyarb"
 toc = true
 +++
 
-## Production platform
+## Platform (retired Nov 2026)
 
-Polymarket binary-pairs arbitrage is a Rust Polymarket arbitrage platform now in production. It evaluates YES–NO pairs after fees and available order-book depth, checking quote freshness, order budgets, and exposure before execution.
+Polymarket binary-pairs arbitrage is a Rust Polymarket arbitrage platform. It ran in production until Nov 2026, when I retired it in favour of a new live strategy. It evaluates YES–NO pairs after fees and available order-book depth, checking quote freshness, order budgets, and exposure before execution.
 
 ## Paper trading and monitoring
 
