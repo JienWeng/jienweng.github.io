@@ -14,9 +14,9 @@ At Quandatics, I work on business transformation through an [internal CRM](@/blo
 
 Earlier, as a Finance Analyst - Data Engineer Intern at Great Eastern Life Assurance, I worked on data pipelines using Hive SQL in Apache Zeppelin.
 
-From Dec 2025 to Nov 2026, at Monash University Malaysia, I researched wastewater treatment plant prediction using RNNs, Transformers, and Markov chain methods. This includes the [Monash Water Platform](@/projects/monash-water.md), CitizenFlood Android app, and operator dashboard. My other research interests include multi-agent reinforcement learning, market microstructure, and quantitative finance.
+From Dec 2025 to Nov 2026, at Monash University Malaysia, I researched wastewater treatment plant prediction using RNNs, Transformers, and Markov chain methods. This includes the [Monash Water Platform](@/projects/monash-water.md), CitizenFlood Android app, and operator dashboard. My other research interests include market microstructure and quantitative finance.
 
-I also build [VideoFlow](@/projects/videoflow.md), a canvas-based AI video studio for web and desktop, and [Polymarket binary-pairs arbitrage](@/projects/polyarb.md), a Rust Polymarket arbitrage platform now in production.
+I also build [VideoFlow](@/projects/videoflow.md), a canvas-based AI video studio for web and desktop, and [Polymarket binary-pairs arbitrage](@/projects/polyarb.md), a Rust Polymarket arbitrage platform I ran until Nov 2026, when I retired it in favour of a live systematic strategy.
 
 I studied Applied Mathematics with Computing at UTAR. I write [notes](@/notes/_index.md) on statistics, optimisation, and reinforcement learning.
 
