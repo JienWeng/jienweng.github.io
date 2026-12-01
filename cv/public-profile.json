@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "https://jienweng.github.io/cv/",
-  "sourceDigest": "02187e03f68c9e9dfb57f60c61be41ae65218e565ffb4fd8f8ead73301a39d60",
+  "sourceDigest": "5a4734a41f6a58e43a89504c371dfe0eb83a948c3c6514ac6c1ecd8840a0ffef",
   "basics": {
     "name": "Jien Weng Lai",
     "email": "laijienweng@gmail.com",
@@ -302,8 +302,8 @@
     },
     {
       "title": "Polymarket binary-pairs arbitrage",
-      "subtitle": "Rust Polymarket arbitrage platform, now in production.",
-      "status": "In production",
+      "subtitle": "Rust Polymarket arbitrage platform, retired Nov 2026.",
+      "status": "Retired",
       "content": "Evaluates Polymarket YES–NO pairs after fees and available depth. Includes exposure limits, persistent paper trading, and an activity dashboard.",
       "case_study": "projects/polyarb/"
     },
