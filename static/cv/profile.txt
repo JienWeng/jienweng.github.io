@@ -14,9 +14,9 @@ At Quandatics, I work on business transformation through an [internal CRM](https
 
 Earlier, as a Finance Analyst - Data Engineer Intern at Great Eastern Life Assurance, I worked on data pipelines using Hive SQL in Apache Zeppelin.
 
-At Monash University Malaysia, I research wastewater treatment plant prediction using RNNs, Transformers, and Markov chain methods. This includes the [Monash Water Platform](https://jienweng.github.io/projects/monash-water/), CitizenFlood Android app, and operator dashboard. My other research interests include multi-agent reinforcement learning, market microstructure, and quantitative finance.
+From Dec 2025 to Nov 2026, at Monash University Malaysia, I researched wastewater treatment plant prediction using RNNs, Transformers, and Markov chain methods. This includes the [Monash Water Platform](https://jienweng.github.io/projects/monash-water/), CitizenFlood Android app, and operator dashboard. My other research interests include market microstructure and quantitative finance.
 
-I also build [VideoFlow](https://jienweng.github.io/projects/videoflow/), a canvas-based AI video studio for web and desktop, and [Polymarket binary-pairs arbitrage](https://jienweng.github.io/projects/polyarb/), a Rust Polymarket arbitrage platform now in production.
+I also build [VideoFlow](https://jienweng.github.io/projects/videoflow/), a canvas-based AI video studio for web and desktop, and [Polymarket binary-pairs arbitrage](https://jienweng.github.io/projects/polyarb/), a Rust Polymarket arbitrage platform I ran until Nov 2026, when I retired it in favour of a live systematic strategy.
 
 I studied Applied Mathematics with Computing at UTAR. I write [notes](https://jienweng.github.io/notes/) on statistics, optimisation, and reinforcement learning.
 
@@ -32,7 +32,7 @@ For my experience and qualifications, see my [CV](https://jienweng.github.io/cv/
 
 ## Current focus
 
-[Now page](https://nownownow.com/about). Last updated November 12, 2026.
+[Now page](https://nownownow.com/about). Last updated November 30, 2026.
 
 **Product delivery.** At CryptoRails, I maintain the backlog and roadmap, define acceptance criteria, and coordinate engineering delivery for multi-chain payments and wallet infrastructure. My [payment lifecycle note](https://jienweng.github.io/notes/cryptorails-transaction-lifecycle/) explains the decisions behind that work.
 
@@ -40,13 +40,13 @@ For my experience and qualifications, see my [CV](https://jienweng.github.io/cv/
 
 **Teaching.** Separately, I teach and coach learners in data science and machine learning at Quandatics Academy. My [hands-on MLOps tutorial](https://jienweng.github.io/notes/intro-to-mlops-tutorial/) is one public teaching sample.
 
-**Research.** I am a Research Assistant at Monash University Malaysia, developing wastewater treatment plant prediction models with RNNs, Transformers, and Markov chain methods on time-series sensor data.
+**Research.** My research-assistant contract at Monash University Malaysia ended in Nov 2026. I worked on wastewater treatment plant prediction with RNNs, Transformers, and Markov chain methods on time-series sensor data.
 
 **Technical consulting.** Supporting ACTBuilder with technical documentation, a knowledge wiki, website maintenance, and Python environment setup.
 
 **Writing.** My [notes](https://jienweng.github.io/notes/) include a nine-part regression series, stochastic modelling, and product decisions. The [Fokker-Planck note](https://jienweng.github.io/notes/fokker_planck_sde/) connects stochastic differential equations with evolving probability distributions.
 
-**Projects.** [VideoFlow](https://jienweng.github.io/projects/videoflow/) is a canvas-based AI video studio for characters, scripts, scenes, image and video generation, and editing. [Polymarket binary-pairs arbitrage](https://jienweng.github.io/projects/polyarb/), my Rust Polymarket arbitrage platform, is in production. The [Monash Water Platform](https://jienweng.github.io/projects/monash-water/) connects CitizenFlood community reporting with wastewater monitoring.
+**Projects.** [VideoFlow](https://jienweng.github.io/projects/videoflow/) is a canvas-based AI video studio for characters, scripts, scenes, image and video generation, and editing. I run a live systematic trading strategy on Polymarket's 5-minute BTC, ETH and SOL markets. It replaced my earlier [Polymarket binary-pairs arbitrage](https://jienweng.github.io/projects/polyarb/) platform, which is now retired. The [Monash Water Platform](https://jienweng.github.io/projects/monash-water/) connects CitizenFlood community reporting with wastewater monitoring.
 
 ## Experience
 
@@ -54,19 +54,17 @@ For my experience and qualifications, see my [CV](https://jienweng.github.io/cv/
 
 Feb 2026 - Present
 
-Product Manager: maintains the backlog and roadmap, runs Scrum ceremonies, and coordinates engineering delivery for multi-chain crypto payment and wallet infrastructure. Defines payment states, settlement criteria, and acceptance criteria for delayed or duplicate payments with the business owner and engineers.
+Product Manager (Independent Consultant)
 
-### Independent Consulting
-
-Apr 2026 - Present
-
-Independent Consultant & Product Manager: business transformation, Web3 product management, proprietary AI research, and data/ML training
+Maintains the backlog and roadmap, runs Scrum ceremonies, and coordinates engineering delivery for multi-chain crypto payments and wallet infrastructure. Defines payment states, settlement criteria, and acceptance criteria for delayed or duplicate payments.
 
 ### Quandatics
 
 Apr 2026 - Present
 
-Contractor, Business Transformation Consultant: maps sales, project delivery, and finance workflows for an internal CRM. Works across requirements, design, development, deployment, and support, including record ownership, approvals, and milestone-to-invoice handovers.
+Business Transformation Consultant (Contractor)
+
+Maps sales, project delivery, and finance workflows for an internal CRM. Works across requirements, design, development, deployment, and support, including record ownership, approvals, and milestone-to-invoice handovers.
 
 Link: https://quandatics.com
 
@@ -74,15 +72,19 @@ Link: https://quandatics.com
 
 Jun 2026 - Present
 
-Contractor, Data Science & Machine Learning Trainer: teaches and coaches learners in data science and machine learning.
+Data Science & Machine Learning Trainer (Contractor)
+
+Teaches and coaches learners in data science and machine learning.
 
 Link: https://academy.quandatics.com
 
 ### Monash University Malaysia
 
-Dec 2025 - Present
+Dec 2025 - Nov 2026
 
-Research Assistant: develops wastewater treatment plant prediction models using RNNs, Transformers, and Markov chain methods on time-series sensor data. Works on the [Monash Water Platform](https://monash-water-platform.vercel.app/), including the CitizenFlood Android app and operator dashboard.
+Research Assistant
+
+Develops wastewater treatment plant prediction models using RNNs, Transformers, and Markov chain methods on time-series sensor data. Works on the [Monash Water Platform](https://monash-water-platform.vercel.app/), including the CitizenFlood Android app and operator dashboard.
 
 Link: https://www.monash.edu
 
@@ -90,13 +92,17 @@ Link: https://www.monash.edu
 
 Jul 2025 - Present
 
-Technical Consultant: supports technical documentation, builds a knowledge wiki, maintains the website, and helps set up Python environments.
+Technical Consultant
+
+Supports technical documentation, builds a knowledge wiki, maintains the website, and helps set up Python environments.
 
 ### Great Eastern Life Assurance
 
 Oct 2024 - Jan 2025
 
-Finance Analyst - Data Engineer Intern: worked on data pipelines using Hive SQL in Apache Zeppelin.
+Finance Analyst, Data Engineer Intern
+
+Worked on data pipelines using Hive SQL in Apache Zeppelin.
 
 Link: https://www.greateasternlife.com/my/en/personal-insurance.html
 
@@ -106,7 +112,9 @@ Link: https://www.greateasternlife.com/my/en/personal-insurance.html
 
 Oct 2022 - Oct 2025
 
-Bachelor of Science (Honours) Applied Mathematics with Computing with Merit
+Bachelor of Science (Honours) Applied Mathematics with Computing
+
+Graduated with Merit.
 
 Link: https://www.utar.edu.my
 
@@ -114,7 +122,7 @@ Link: https://www.utar.edu.my
 
 Oct 2021 - Oct 2022
 
-Foundation · Science
+Foundation in Science
 
 Link: https://www.utar.edu.my
 
@@ -282,39 +290,39 @@ Link: https://www.linkedin.com/learning/certificates/31163a64417d9ee58f69f9da29a
 
 Oct 2024
 
-Undergraduate scholarship awarded by the Kuok Foundation.
+Undergraduate scholarship
 
 ### HuaZong Education Fund
 
 Apr 2024
 
-Study grant awarded by the HuaZong Education Fund.
+Study grant
 
 ### KIT Foundation Scholarship
 
 May 2023
 
-Scholarship awarded by the KIT Foundation.
+Scholarship
 
 ### UTAR Scholarships for Top Achievers
 
 Oct 2022
 
-Merit-based tuition scholarship for academic performance at UTAR.
+Merit-based tuition scholarship
 
 ### UTAR Scholarships for Top Achievers (Pre-U)
 
 Oct 2021
 
-Merit-based tuition scholarship for the UTAR Foundation programme.
+Merit-based tuition scholarship, Foundation programme
 
 ## Open Source
 
 ### SymPy
 
-12 Mar 2026
+Mar 2026
 
-PR #29376: add type annotations to warning helpers
+Contributor, PR #29376
 
 Added type annotations to SymPy’s warning helpers. Reviewed and merged into SymPy master.
 
@@ -322,19 +330,19 @@ Link: https://github.com/sympy/sympy/pull/29376
 
 ## Volunteering
 
-### Mentor & Judge, KitaHack 2026
+### KitaHack 2026
 
 Mar 2026
 
-Google Developer Groups on Campus Malaysia
+Mentor and judge, Google Developer Groups on Campus Malaysia
 
 Mentored participating teams and judged project submissions.
 
-### Hackathon Mentor
+### CodeNection 2025
 
 Oct 2025
 
-CodeNection
+Hackathon mentor
 
 Mentored student teams throughout the hackathon.
 
@@ -363,20 +371,6 @@ Status: Manuscript resubmission · Original Research Article
 Satellite rainfall products are often evaluated with gauges that sample different periods and spatial supports. We assessed daily IMERG Final V07 rainfall over Malaysia from October 2015 to September 2025, separating regional rainfall patterns from gauge-footprint and gauge-to-footprint effects. IMERG can screen regional rainfall patterns, but local high-intensity verification remains gauge-dependent.
 
 Topics: Satellite Rainfall, Environmental Monitoring, Malaysia, Remote Sensing
-
-### The Primacy of Information Design Over Algorithm Selection in Multi-Agent Cooperation
-
-Apr 2026
-
-Authors: Jien Weng Lai, Wei Lun Tan, Ying Loong Lee and Ming Fai Chow
-
-Venue: IEEE Social Computation
-
-Status: Under review
-
-A full-factorial experiment in the Public Goods Game shows that information regime and incentive strength explain 85.8% of cooperation-rate variance; algorithm choice accounts for just 3.8%. Agents with the least information cooperate most (83% versus 42% under full observation), attributable to state-space compression. TreeSHAP and Shapley-variance decomposition confirm information structure, not algorithm selection, as the primary design lever for cooperation.
-
-Topics: Multi-Agent Reinforcement Learning, Public Goods Game, Information Design, Cooperation
 
 ### Optimal Execution with Alpha Signals
 
@@ -410,9 +404,9 @@ Case study: https://jienweng.github.io/projects/videoflow/
 
 ### Polymarket binary-pairs arbitrage
 
-Rust Polymarket arbitrage platform, now in production.
+Rust Polymarket arbitrage platform, retired Nov 2026.
 
-Status: In production
+Status: Retired
 
 Evaluates Polymarket YES–NO pairs after fees and available depth. Includes exposure limits, persistent paper trading, and an activity dashboard.
 

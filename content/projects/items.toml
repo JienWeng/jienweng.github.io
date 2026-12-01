@@ -27,9 +27,9 @@ case_study = "projects/polyarb/"
 case_study_label = "Explore Polymarket binary-pairs arbitrage"
 category = "Web3"
 title = "Polymarket binary-pairs arbitrage"
-subtitle = "Rust Polymarket arbitrage platform, now in production."
+subtitle = "Rust Polymarket arbitrage platform, retired Nov 2026."
 content = "Evaluates Polymarket YES–NO pairs after fees and available depth. Includes exposure limits, persistent paper trading, and an activity dashboard."
-status = "In production"
+status = "Retired"
 source_note = "Source code is not publicly shared."
 
 [[collection]]

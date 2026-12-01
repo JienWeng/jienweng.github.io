@@ -94,7 +94,7 @@
 
   <section class="v3-research" aria-labelledby="v3-research-title">
     <h2 id="v3-research-title" class="v3-section-title">Research</h2>
-    <p class="v3-research-lede">Multi-agent reinforcement learning, market microstructure, and environmental monitoring.</p>
+    <p class="v3-research-lede">Market microstructure, quantitative finance, and environmental monitoring.</p>
     <ul class="v3-index v3-pubs">
       {% for pub in pubs.collection %}
       <li><a href="{% if pub.link %}{{ pub.link }}{% else %}{{ get_url(path='/publications/') }}{% endif %}"><span class="v3-index-title">{{ pub.title }}</span><span class="v3-index-sub">{{ pub.venue }}</span><span class="v3-index-cat">{{ pub.status | split(pat=" · ") | first }}</span></a></li>
