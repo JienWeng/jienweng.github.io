@@ -266,7 +266,7 @@ Issued Oct 2024
 
 Issuer: IBM
 
-Link: https://www.coursera.org/account/accomplishments/specialization/VXTZ7EFLXX2V
+Link: https://www.coursera.org/account/accomplishments/professional-cert/OSVLSAL5XQQL
 
 ### Google Data Analytics
 
@@ -274,7 +274,7 @@ Issued Jun 2024
 
 Issuer: Google
 
-Link: https://www.coursera.org/account/accomplishments/professional-cert/OSVLSAL5XQQL
+Link: https://www.coursera.org/account/accomplishments/professional-cert/VXTZ7EFLXX2V
 
 ### NLP for Machine Learning
 
