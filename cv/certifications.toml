@@ -6,6 +6,7 @@ subtitle = "Issued Dec 2026"
 credential_id = "2e2e48f7ee9e4da5be60fc26d4d5815a"
 skills = ["Revenue Operations", "CRM"]
 logo = "/img/cv/logo-hubspot.png"
+link = "https://app-na2.hubspot.com/academy/achievements/2dt0pw81/en/1/jien-weng-lai/hubspot-revenue-operations-certified"
 
 [[collection]]
 type = "art_simple"
