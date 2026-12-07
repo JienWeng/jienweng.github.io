@@ -42,7 +42,6 @@ Contact: laijienweng@gmail.com
 ## Research
 
 - [Publications](https://jienweng.github.io/publications/)
-- Separating spatial support and observation effects in satellite rainfall monitoring over Malaysia — Manuscript resubmission · Original Research Article, Environmental Monitoring and Assessment · Springer Nature, Aug 2026.
 - Optimal Execution with Alpha Signals — Published, SSRN, Apr 2026. https://doi.org/10.2139/ssrn.6323159
 
 ## Public projects

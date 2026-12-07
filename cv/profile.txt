@@ -366,20 +366,6 @@ Member of the Kuok Foundation scholars community.
 
 ## Publications
 
-### Separating spatial support and observation effects in satellite rainfall monitoring over Malaysia
-
-Aug 2026
-
-Authors: Jien Weng Lai
-
-Venue: Environmental Monitoring and Assessment · Springer Nature
-
-Status: Manuscript resubmission · Original Research Article
-
-Satellite rainfall products are often evaluated with gauges that sample different periods and spatial supports. We assessed daily IMERG Final V07 rainfall over Malaysia from October 2015 to September 2025, separating regional rainfall patterns from gauge-footprint and gauge-to-footprint effects. IMERG can screen regional rainfall patterns, but local high-intensity verification remains gauge-dependent.
-
-Topics: Satellite Rainfall, Environmental Monitoring, Malaysia, Remote Sensing
-
 ### Optimal Execution with Alpha Signals
 
 Apr 2026

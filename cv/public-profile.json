@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "https://jienweng.github.io/cv/",
-  "sourceDigest": "a3eef1dd528e539a4dc29f9db2384ec1da678756cf196e2a26e6b8142ed06e2a",
+  "sourceDigest": "171fcc4b86ccdb3e7f4ac7a7ada06bdea5b01af3275a9af5b85e6341002546a5",
   "basics": {
     "name": "Jien Weng Lai",
     "email": "laijienweng@gmail.com",
@@ -266,20 +266,6 @@
       }
     ],
     "Publications": [
-      {
-        "title": "Separating spatial support and observation effects in satellite rainfall monitoring over Malaysia",
-        "date": "Aug 2026",
-        "authors": "Jien Weng Lai",
-        "venue": "Environmental Monitoring and Assessment · Springer Nature",
-        "status": "Manuscript resubmission · Original Research Article",
-        "content": "Satellite rainfall products are often evaluated with gauges that sample different periods and spatial supports. We assessed daily IMERG Final V07 rainfall over Malaysia from October 2015 to September 2025, separating regional rainfall patterns from gauge-footprint and gauge-to-footprint effects. IMERG can screen regional rainfall patterns, but local high-intensity verification remains gauge-dependent.",
-        "tags": [
-          "Satellite Rainfall",
-          "Environmental Monitoring",
-          "Malaysia",
-          "Remote Sensing"
-        ]
-      },
       {
         "title": "Optimal Execution with Alpha Signals",
         "date": "Apr 2026",
