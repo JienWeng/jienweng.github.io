@@ -1,5 +1,14 @@
 [[collection]]
 type = "art_simple"
+title = "HubSpot Revenue Operations"
+issuer = "HubSpot Academy"
+subtitle = "Issued Dec 2026"
+credential_id = "2e2e48f7ee9e4da5be60fc26d4d5815a"
+skills = ["Revenue Operations", "CRM"]
+logo = "/img/cv/logo-hubspot.png"
+
+[[collection]]
+type = "art_simple"
 title = "Agile Project Management"
 issuer = "Google"
 subtitle = "Issued Sep 2026"
