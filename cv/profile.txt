@@ -1,6 +1,6 @@
 # Jien Weng Lai
 
-> Jien Weng, Product Manager & Researcher working on Web3 payments, business transformation, and applied AI research.
+> Jien Weng, crypto product manager for payments and trading products. Applied maths, quant research, data and ML.
 
 Official public profile: https://jienweng.github.io/
 Current CV: https://jienweng.github.io/cv/
@@ -8,7 +8,7 @@ Contact: laijienweng@gmail.com
 
 ## Profile
 
-I’m Jien Weng, an independent consultant and product manager. At CryptoRails, I maintain the product backlog, define acceptance criteria, and coordinate engineering delivery for multi-chain crypto payments and wallet infrastructure.
+I’m Jien Weng, a product manager for crypto payments and trading products. At CryptoRails, I maintain the product backlog, define acceptance criteria, and coordinate engineering delivery for multi-chain crypto payments and wallet infrastructure.
 
 At Quandatics, I work on business transformation through an [internal CRM](https://jienweng.github.io/blog/quandatics-crm-business-transformation/) linking sales, project delivery, and finance. My role spans requirements, design, development, deployment, and support. Separately, I teach and coach learners in data science and machine learning at Quandatics Academy.
 
