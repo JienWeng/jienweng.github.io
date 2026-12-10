@@ -1,6 +1,6 @@
 base_url = "https://jienweng.github.io"
 title = "Jien Weng"
-description = "Jien Weng, Product Manager & Researcher working on Web3 payments, business transformation, and applied AI research."
+description = "Jien Weng, crypto product manager for payments and trading products. Applied maths, quant research, data and ML."
 default_language = "en"
 output_dir = "public"
 compile_sass = true
@@ -30,7 +30,7 @@ anchors = "on"
 
 [extra]
 site_title = "Jien Weng"
-tagline = "Web3 product management, business transformation, AI, data, and research."
+tagline = "Crypto product management for payments and trading, backed by applied maths and code."
 author = "Jien Weng"
 email = "laijienweng@gmail.com"
 github = "https://github.com/jienweng"

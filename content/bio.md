@@ -1,6 +1,6 @@
 +++
 title = "About"
-description = "Jien Weng: product management, Web3 payments, business systems, and applied AI research."
+description = "Jien Weng: crypto product manager for payments and trading products, with applied maths and code."
 template = "about.html"
 updated = 2026-11-12
 
@@ -8,7 +8,7 @@ updated = 2026-11-12
 portrait = "img/profile.webp"
 +++
 
-I’m Jien Weng, an independent consultant and product manager. At CryptoRails, I maintain the product backlog, define acceptance criteria, and coordinate engineering delivery for multi-chain crypto payments and wallet infrastructure.
+I’m Jien Weng, a product manager for crypto payments and trading products. At CryptoRails, I maintain the product backlog, define acceptance criteria, and coordinate engineering delivery for multi-chain crypto payments and wallet infrastructure.
 
 At Quandatics, I work on business transformation through an [internal CRM](@/blog/quandatics-crm-business-transformation.md) linking sales, project delivery, and finance. My role spans requirements, design, development, deployment, and support. Separately, I teach and coach learners in data science and machine learning at Quandatics Academy.
 
