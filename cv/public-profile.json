@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "https://jienweng.github.io/cv/",
-  "sourceDigest": "05440650542effa7fb83139e6e5da81feced1473aa68abaee3ccd81d01357111",
+  "sourceDigest": "e102bcf814aa3dc1919abb08a734aee0d362e34197bc537d516d7f2fefdfdd01",
   "basics": {
     "name": "Jien Weng Lai",
     "email": "laijienweng@gmail.com",
@@ -266,6 +266,21 @@
       }
     ],
     "Publications": [
+      {
+        "title": "Optimal Execution of Cryptocurrency Perpetual Futures with an Ornstein-Uhlenbeck Alpha Signal and Discrete Funding Timestamps",
+        "date": "Dec 2026",
+        "authors": "Jien Weng Lai",
+        "venue": "SSRN",
+        "status": "Published",
+        "content": "Closed-form optimal execution for crypto perpetual futures with discrete eight-hourly funding settlements, a mean-reverting basis and a short-horizon alpha signal, with fee-aware extensions and walk-forward backtests on Binance perpetuals.",
+        "link": "https://doi.org/10.2139/ssrn.7776101",
+        "tags": [
+          "Quantitative Finance",
+          "Optimal Execution",
+          "Perpetual Futures",
+          "Market Microstructure"
+        ]
+      },
       {
         "title": "Optimal Execution with Alpha Signals",
         "date": "Apr 2026",

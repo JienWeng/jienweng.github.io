@@ -366,6 +366,22 @@ Member of the Kuok Foundation scholars community.
 
 ## Publications
 
+### Optimal Execution of Cryptocurrency Perpetual Futures with an Ornstein-Uhlenbeck Alpha Signal and Discrete Funding Timestamps
+
+Dec 2026
+
+Authors: Jien Weng Lai
+
+Venue: SSRN
+
+Status: Published
+
+Closed-form optimal execution for crypto perpetual futures with discrete eight-hourly funding settlements, a mean-reverting basis and a short-horizon alpha signal, with fee-aware extensions and walk-forward backtests on Binance perpetuals.
+
+Link: https://doi.org/10.2139/ssrn.7776101
+
+Topics: Quantitative Finance, Optimal Execution, Perpetual Futures, Market Microstructure
+
 ### Optimal Execution with Alpha Signals
 
 Apr 2026

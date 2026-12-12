@@ -42,6 +42,7 @@ Contact: laijienweng@gmail.com
 ## Research
 
 - [Publications](https://jienweng.github.io/publications/)
+- Optimal Execution of Cryptocurrency Perpetual Futures with an Ornstein-Uhlenbeck Alpha Signal and Discrete Funding Timestamps — Published, SSRN, Dec 2026. https://doi.org/10.2139/ssrn.7776101
 - Optimal Execution with Alpha Signals — Published, SSRN, Apr 2026. https://doi.org/10.2139/ssrn.6323159
 
 ## Public projects
