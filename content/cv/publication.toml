@@ -1,5 +1,17 @@
 [[collection]]
 type = "card_expandable"
+title = "Optimal Execution of Cryptocurrency Perpetual Futures with an Ornstein-Uhlenbeck Alpha Signal and Discrete Funding Timestamps"
+authors = "Jien Weng Lai"
+venue = "SSRN"
+status = "Published"
+date = "Dec 2026"
+link = "https://doi.org/10.2139/ssrn.7776101"
+content = "Closed-form optimal execution for crypto perpetual futures with discrete eight-hourly funding settlements, a mean-reverting basis and a short-horizon alpha signal, with fee-aware extensions and walk-forward backtests on Binance perpetuals."
+tags = ["Quantitative Finance", "Optimal Execution", "Perpetual Futures", "Market Microstructure"]
+featured = true
+
+[[collection]]
+type = "card_expandable"
 title = "Optimal Execution with Alpha Signals"
 authors = "Jien Weng Lai"
 venue = "SSRN"
