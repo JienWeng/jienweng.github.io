@@ -1,0 +1,47 @@
+[[collection]]
+type = "card_expandable"
+title = "Optimal Execution of Cryptocurrency Perpetual Futures with an Ornstein-Uhlenbeck Alpha Signal and Discrete Funding Timestamps"
+authors = "Jien Weng Lai"
+venue = "SSRN"
+status = "Published"
+date = "Dec 2026"
+link = "https://doi.org/10.2139/ssrn.7776101"
+pdf = "https://ssrn.com/abstract=7776101"
+content = """
+Perpetual futures dominate cryptocurrency trading volume and anchor contract prices to spot markets through periodic funding payments settled every eight hours. Unlike continuous dividend yields, funding transfers are paid as lump sums on positions held across discrete settlement timestamps under a time-weighted basis average and dead-zone clamp. We develop a continuous-time optimal execution model for perpetual futures combining discrete time-weighted funding settlements, a mean-reverting basis, and a short-horizon order-flow signal, alongside constrained and fee-aware extensions for proportional taker fees. Across scheduled transfer timestamps, the piecewise dynamic programming problem admits a unique closed-form value function and feedback trading schedule, repairing a divergent kernel in prior work. The optimal trading rate jumps across each funding snapshot, while an exact monotone schedule and a heuristic asymmetric fee deadband suppress round-trip reversals. Walk-forward backtests on Binance perpetual futures clarify when funding-aware execution helps and when it does not. For spot-hedged desks isolating direct execution and funding costs, all four monotone funding-aware policies achieve statistically significant savings of 1.5 to 2.2 basis points over time-weighted execution in March 2024. By contrast, unhedged risk-adjusted gains are not statistically significant, and unconstrained fee-free policies lose heavily to taker-fee churn.
+"""
+tags = ["Optimal Execution", "Perpetual Futures", "Funding Rates", "Ornstein-Uhlenbeck", "HJB Equation", "Market Microstructure"]
+bibtex = """
+@misc{lai2026perpetual,
+  title        = {Optimal Execution of Cryptocurrency Perpetual Futures with an Ornstein-Uhlenbeck Alpha Signal and Discrete Funding Timestamps},
+  author       = {Lai, Jien Weng},
+  year         = {2026},
+  howpublished = {SSRN Working Paper},
+  doi          = {10.2139/ssrn.7776101},
+  url          = {https://ssrn.com/abstract=7776101}
+}
+"""
+
+[[collection]]
+type = "card_expandable"
+title = "Optimal Execution with Alpha Signals"
+authors = "Jien Weng Lai"
+venue = "SSRN"
+status = "Published"
+date = "Apr 2026"
+link = "https://doi.org/10.2139/ssrn.6323159"
+pdf = "https://ssrn.com/abstract=6323159"
+content = """
+The execution of large portfolio transactions requires balancing market impact and adverse price drift. The Almgren-Chriss (2001) framework provides a mean-variance trade-off for martingale price processes, but practitioners often use short-term alpha signals. This paper re-evaluates optimal liquidation with Stochastic Optimal Control. Adding a mean-reverting alpha signal to the price dynamics produces a closed-form solution through the Hamilton-Jacobi-Bellman (HJB) equation. The resulting trading rate is affine in current inventory and the predictive signal, giving institutional execution desks a transparent additive framework.
+"""
+tags = ["Optimal Execution", "Alpha Signals", "HJB Equation", "Stochastic Control", "LQG Regulation", "Quantitative Finance"]
+bibtex = """
+@misc{lai2026execution,
+  title        = {Optimal Execution with Alpha Signals},
+  author       = {Lai, Jien Weng},
+  year         = {2026},
+  howpublished = {SSRN Working Paper},
+  doi          = {10.2139/ssrn.6323159},
+  url          = {https://ssrn.com/abstract=6323159}
+}
+"""
