@@ -1,5 +1,5 @@
 +++
 title = "Projects"
-description = "VideoFlow, Polymarket binary-pairs arbitrage, the Monash Water Platform, and business systems."
+description = "VideoFlow, Polymarket binary-pairs arbitrage, InsightTwin (Monash water platform), and business systems."
 template = "projects.html"
 +++

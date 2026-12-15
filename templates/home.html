@@ -84,7 +84,7 @@
     <div class="v3-more">
       <h3 class="v3-sub-title">Things I build on the side</h3>
       <ul class="v3-index">
-        {% for project in projects.collection %}{% if project.id == "videoflow" or project.id == "polyarb" or project.id == "monash-water" %}
+        {% for project in projects.collection %}{% if project.id == "videoflow" or project.id == "polyarb" or project.id == "insighttwin" %}
         <li><a href="{{ get_url(path=project.case_study) }}"><span class="v3-index-title">{{ project.title }}</span><span class="v3-index-sub">{{ project.subtitle }}</span><span class="v3-index-cat">{{ project.category }}</span></a></li>
         {% endif %}{% endfor %}
       </ul>
