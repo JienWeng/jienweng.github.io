@@ -19,7 +19,7 @@ CitizenFlood collects community observations on Android. The dashboard supports 
 ## CitizenFlood Android app for water observations
 
 <figure class="project-phone">
-  <img src="/img/projects/insighttwin/citizenflood.webp" alt="CitizenFlood 1.1.0 map with the report menu open: flooding, rain, water appearance and add measurement" width="720" height="1600" loading="lazy" decoding="async">
+  <img src="/img/projects/insighttwin/citizenflood-1.1.0.webp" alt="CitizenFlood 1.1.0 map with the report menu open: flooding, rain, water appearance and add measurement" width="720" height="1600" loading="lazy" decoding="async">
   <figcaption>CitizenFlood 1.1.0 · report menu on the map</figcaption>
 </figure>
 
