@@ -24,3 +24,9 @@
 .project-breadcrumb a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); }
 
 .project-detail-overview-text { grid-template-columns: 1fr; max-width: 68ch; }
+
+.prose .project-phone { float: right; width: 220px; margin: 4px 0 24px 32px; }
+.prose .project-phone img { width: 100%; height: auto; display: block; border: 1px solid var(--rule); border-radius: 18px; }
+.prose .project-phone figcaption { font-size: .8125rem; color: var(--ink-soft); margin-top: 10px; }
+.prose .wide { clear: both; }
+@media (max-width: 600px) { .prose .project-phone { float: none; width: min(70%, 240px); margin: 8px auto 24px; } }

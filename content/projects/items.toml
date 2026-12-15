@@ -46,7 +46,6 @@ img_width = 1280
 img_height = 853
 image_alt = "InsightTwin public website introducing CitizenFlood community reporting and wastewater monitoring"
 caption = "insighttwin.page · CitizenFlood & operator tools"
-secondary_img = "/img/projects/insighttwin/citizenflood.webp"
 link = "https://insighttwin.page/"
 link_label = "Visit InsightTwin"
 app_link = "https://insighttwin.page/download"
