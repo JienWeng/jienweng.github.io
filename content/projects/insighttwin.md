@@ -24,19 +24,19 @@ CitizenFlood lets people record what they see from an Android phone: flooding, r
 
 Version 1.1.0 shares one account and one service with the website, so a report made on the phone shows up on the platform. The [Android download page](https://insighttwin.page/download) provides the APK directly, with no Play Store needed. Community reports are observations; they should be interpreted separately from laboratory measurements.
 
-{{ figure(src="/img/projects/insighttwin/download.webp", alt="InsightTwin download page for the CitizenFlood Android app, version 1.1.0", width=1280, height=853, caption="insighttwin.page/download · CitizenFlood 1.1.0 direct APK") }}
+{{ figure(src="/img/projects/insighttwin/download.webp", mobile_src="/img/projects/insighttwin/download-mobile.webp", mobile_width=780, mobile_height=1280, alt="InsightTwin download page for the CitizenFlood Android app, version 1.1.0", width=1280, height=853, caption="insighttwin.page/download · CitizenFlood 1.1.0 direct APK") }}
 
 ## Wastewater treatment plant operator dashboard
 
 The [operator dashboard](https://insighttwin.page/dashboard) maps the monitored treatment plants around the Klang Valley, with a plant search, a community-report layer, and a simulation lab for scenario exploration. Laboratory readings, community observations, and illustrative model outputs have different meanings and keep their source context. Scenario outputs are illustrative rather than validated predictions.
 
-{{ figure(src="/img/projects/insighttwin/dashboard.webp", alt="InsightTwin water monitoring dashboard: map of the Klang Valley with the NXP and Petaling-Mawar treatment plants", width=1280, height=853, caption="Operator dashboard · plant map, search and community reports") }}
+{{ figure(src="/img/projects/insighttwin/dashboard.webp", mobile_src="/img/projects/insighttwin/dashboard-mobile.webp", mobile_width=780, mobile_height=1280, alt="InsightTwin water monitoring dashboard: map of the Klang Valley with the NXP and Petaling-Mawar treatment plants", width=1280, height=853, caption="Operator dashboard · plant map, search and community reports") }}
 
 ## Documentation
 
 The [user manual](https://docs.insighttwin.page/) covers getting started for citizens and operators, reporting and monitoring workflows, model methods, and release procedures.
 
-{{ figure(src="/img/projects/insighttwin/docs.webp", alt="InsightTwin documentation site home page with guides for citizens and operators", width=1280, height=853, caption="docs.insighttwin.page · user manual") }}
+{{ figure(src="/img/projects/insighttwin/docs.webp", mobile_src="/img/projects/insighttwin/docs-mobile.webp", mobile_width=780, mobile_height=1280, alt="InsightTwin documentation site home page with guides for citizens and operators", width=1280, height=853, caption="docs.insighttwin.page · user manual") }}
 
 ## Wastewater research, publications, and experience
 
