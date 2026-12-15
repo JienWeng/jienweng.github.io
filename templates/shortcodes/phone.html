@@ -1,0 +1,4 @@
+<figure class="project-phone">
+  <img src="{{ get_url(path=src) }}" alt="{{ alt | default(value='') }}" {% if width %}width="{{ width }}"{% endif %} {% if height %}height="{{ height }}"{% endif %} loading="lazy" decoding="async">
+  {% if caption %}<figcaption>{{ caption }}</figcaption>{% endif %}
+</figure>
