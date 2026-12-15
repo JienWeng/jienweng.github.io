@@ -25,12 +25,12 @@
 
 .project-detail-overview-text { grid-template-columns: 1fr; max-width: 68ch; }
 
-.prose figure.project-phone { float: right; width: 220px; margin: 4px 0 24px 32px; }
+.portfolio:not(.home) .prose figure.project-phone { float: right; width: 220px; margin: 4px 0 24px 32px; }
 .prose figure.project-phone img { width: 100%; height: auto; margin: 0; display: block; border: 1px solid var(--rule); border-radius: 18px; }
 .prose figure.project-phone figcaption { font-size: .8125rem; color: var(--ink-soft); margin-top: 10px; }
 .prose .wide { clear: both; }
 @media (max-width: 600px) {
-  .prose figure.project-phone { float: none; width: min(62%, 230px); margin: 8px auto 28px; }
+  .portfolio:not(.home) .prose figure.project-phone { float: none; width: min(62%, 230px); margin: 8px auto 28px; }
   .prose figure.project-phone figcaption, figure.has-mobile figcaption { text-align: center; }
   figure.has-mobile picture { display: block; }
   figure.has-mobile img { width: min(78%, 300px); height: auto; margin: 0 auto; display: block; border: 1px solid var(--rule); border-radius: 18px; }
