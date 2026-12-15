@@ -35,3 +35,4 @@
   figure.has-mobile picture { display: block; }
   figure.has-mobile img { width: min(78%, 300px); height: auto; margin: 0 auto; display: block; border: 1px solid var(--rule); border-radius: 18px; }
 }
+@media (max-width: 600px) { .project-detail-reading > aside { display: none; } }
