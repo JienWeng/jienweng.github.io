@@ -1,10 +1,10 @@
 +++
 title = "Now"
-description = "Current work in Web3 product delivery, CRM systems, data science teaching, VideoFlow, and live systematic trading on Polymarket."
-updated = 2026-11-30
+description = "Current work in crypto payments, business systems, data science teaching, and independent projects."
+updated = 2026-12-23
 +++
 
-[Now page](https://nownownow.com/about). Last updated November 30, 2026.
+[Now page](https://nownownow.com/about). Last updated December 23, 2026.
 
 **Product delivery.** At CryptoRails, I maintain the backlog and roadmap, define acceptance criteria, and coordinate engineering delivery for multi-chain payments and wallet infrastructure. My [payment lifecycle note](@/notes/cryptorails-transaction-lifecycle.md) explains the decisions behind that work.
 
@@ -18,4 +18,4 @@ updated = 2026-11-30
 
 **Writing.** My [notes](@/notes/_index.md) include a nine-part regression series, stochastic modelling, and product decisions. The [Fokker-Planck note](@/notes/fokker_planck_sde.md) connects stochastic differential equations with evolving probability distributions.
 
-**Projects.** [VideoFlow](@/projects/videoflow.md) is a canvas-based AI video studio for characters, scripts, scenes, image and video generation, and editing. I run a live systematic trading strategy on Polymarket's 5-minute BTC, ETH and SOL markets. It replaced my earlier [Polymarket binary-pairs arbitrage](@/projects/polyarb.md) platform, which is now retired. [InsightTwin](@/projects/insighttwin.md), the Monash water platform I built, is live and connects CitizenFlood community reporting with wastewater monitoring.
+**Projects.** [VideoFlow](@/projects/videoflow.md) is a canvas-based AI video studio for characters, scripts, scenes, image and video generation, and editing. [InsightTwin](@/projects/insighttwin.md), the Monash water platform I built, is live and connects CitizenFlood community reporting with wastewater monitoring.

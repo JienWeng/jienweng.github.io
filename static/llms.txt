@@ -1,6 +1,6 @@
 # Jien Weng Lai
 
-> Jien Weng, Product Manager & Researcher working on Web3 payments, business transformation, and applied AI research.
+> Jien Weng, crypto product manager for payments and trading products. Applied maths, quant research, data and ML.
 
 Official personal website and public professional information. The text CV contains the complete current public CV and project summaries. Publication statuses below distinguish published work from manuscripts under review.
 
@@ -31,7 +31,7 @@ Contact: laijienweng@gmail.com
 
 ## Earlier experience
 
-- Monash University Malaysia (Dec 2025 - Nov 2026): Develops wastewater treatment plant prediction models using RNNs, Transformers, and Markov chain methods on time-series sensor data. Works on the [Monash Water Platform](https://monash-water-platform.vercel.app/), including the CitizenFlood Android app and operator dashboard.
+- Monash University Malaysia (Dec 2025 - Nov 2026): Develops wastewater treatment plant prediction models using RNNs, Transformers, and Markov chain methods on time-series sensor data. Built [InsightTwin](https://insighttwin.page/), the Monash water platform, including the CitizenFlood Android app and operator dashboard.
 - Great Eastern Life Assurance (Oct 2024 - Jan 2025): Worked on data pipelines using Hive SQL in Apache Zeppelin.
 
 ## Education
@@ -42,15 +42,14 @@ Contact: laijienweng@gmail.com
 ## Research
 
 - [Publications](https://jienweng.github.io/publications/)
-- Separating spatial support and observation effects in satellite rainfall monitoring over Malaysia — Manuscript resubmission · Original Research Article, Environmental Monitoring and Assessment · Springer Nature, Aug 2026.
+- Optimal Execution of Cryptocurrency Perpetual Futures with an Ornstein-Uhlenbeck Alpha Signal and Discrete Funding Timestamps — Published, SSRN, Dec 2026. https://doi.org/10.2139/ssrn.7776101
 - Optimal Execution with Alpha Signals — Published, SSRN, Apr 2026. https://doi.org/10.2139/ssrn.6323159
 
 ## Public projects
 
 - [Work index](https://jienweng.github.io/projects/)
 - [VideoFlow](https://jienweng.github.io/projects/videoflow/): A Go and SvelteKit studio for web and Electron desktop, connecting characters, scripts, scenes, image/video generation, and editing. Status: Web & Electron desktop.
-- [Polymarket binary-pairs arbitrage](https://jienweng.github.io/projects/polyarb/): Evaluates Polymarket YES–NO pairs after fees and available depth. Includes exposure limits, persistent paper trading, and an activity dashboard. Status: Retired.
-- [Monash Water Platform](https://jienweng.github.io/projects/monash-water/): Monash research work: CitizenFlood Android reporting and a wastewater dashboard with illustrative scenarios. Status: Research assistant · Monash.
+- [InsightTwin](https://jienweng.github.io/projects/insighttwin/): Built for Monash University Malaysia: CitizenFlood Android reporting, a wastewater monitoring dashboard, accounts, and a user manual, live at insighttwin.page. Status: Built at Monash · live.
 - [Internal CRM](https://jienweng.github.io/blog/quandatics-crm-business-transformation/): An internal CRM for Quandatics, designed around the handoffs between sales, delivery, and finance. Status: In progress.
 - [ZakatDAO](https://github.com/JienWeng/ZakatDAO): Uses smart contracts to record and distribute zakat payments.
 - [FacePay](https://github.com/JienWeng/FacePay): Tests face recognition as an identity check during payment.
