@@ -3,7 +3,7 @@ type = "card"
 title = "CryptoRails"
 summary = "Payment states, acceptance criteria, and delivery for multi-chain payments."
 date = "Feb 2026 - Present"
-subtitle = "Product Manager (Independent Consultant)"
+subtitle = "Product Manager"
 content = "Maintains the backlog and roadmap, runs Scrum ceremonies, and coordinates engineering delivery for multi-chain crypto payments and wallet infrastructure. Defines payment states, settlement criteria, and acceptance criteria for delayed or duplicate payments."
 featured = true
 

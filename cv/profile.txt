@@ -16,7 +16,7 @@ Earlier, as a Finance Analyst - Data Engineer Intern at Great Eastern Life Assur
 
 From Dec 2025 to Nov 2026, at Monash University Malaysia, I researched wastewater treatment plant prediction using RNNs, Transformers, and Markov chain methods. I built [InsightTwin](https://jienweng.github.io/projects/insighttwin/), the Monash water platform with the CitizenFlood Android app and operator dashboard, now live at insighttwin.page. My other research interests include market microstructure and quantitative finance.
 
-I also build [VideoFlow](https://jienweng.github.io/projects/videoflow/), a canvas-based AI video studio for web and desktop, and [Polymarket binary-pairs arbitrage](https://jienweng.github.io/projects/polyarb/), a Rust Polymarket arbitrage platform I ran until Nov 2026, when I retired it in favour of a live systematic strategy.
+I also build [VideoFlow](https://jienweng.github.io/projects/videoflow/), a canvas-based AI video studio for web and desktop.
 
 I studied Applied Mathematics with Computing at UTAR. I write [notes](https://jienweng.github.io/notes/) on statistics, optimisation, and reinforcement learning.
 
@@ -32,7 +32,7 @@ For my experience and qualifications, see my [CV](https://jienweng.github.io/cv/
 
 ## Current focus
 
-[Now page](https://nownownow.com/about). Last updated November 30, 2026.
+[Now page](https://nownownow.com/about). Last updated December 23, 2026.
 
 **Product delivery.** At CryptoRails, I maintain the backlog and roadmap, define acceptance criteria, and coordinate engineering delivery for multi-chain payments and wallet infrastructure. My [payment lifecycle note](https://jienweng.github.io/notes/cryptorails-transaction-lifecycle/) explains the decisions behind that work.
 
@@ -46,7 +46,7 @@ For my experience and qualifications, see my [CV](https://jienweng.github.io/cv/
 
 **Writing.** My [notes](https://jienweng.github.io/notes/) include a nine-part regression series, stochastic modelling, and product decisions. The [Fokker-Planck note](https://jienweng.github.io/notes/fokker_planck_sde/) connects stochastic differential equations with evolving probability distributions.
 
-**Projects.** [VideoFlow](https://jienweng.github.io/projects/videoflow/) is a canvas-based AI video studio for characters, scripts, scenes, image and video generation, and editing. I run a live systematic trading strategy on Polymarket's 5-minute BTC, ETH and SOL markets. It replaced my earlier [Polymarket binary-pairs arbitrage](https://jienweng.github.io/projects/polyarb/) platform, which is now retired. [InsightTwin](https://jienweng.github.io/projects/insighttwin/), the Monash water platform I built, is live and connects CitizenFlood community reporting with wastewater monitoring.
+**Projects.** [VideoFlow](https://jienweng.github.io/projects/videoflow/) is a canvas-based AI video studio for characters, scripts, scenes, image and video generation, and editing. [InsightTwin](https://jienweng.github.io/projects/insighttwin/), the Monash water platform I built, is live and connects CitizenFlood community reporting with wastewater monitoring.
 
 ## Experience
 
@@ -54,7 +54,7 @@ For my experience and qualifications, see my [CV](https://jienweng.github.io/cv/
 
 Feb 2026 - Present
 
-Product Manager (Independent Consultant)
+Product Manager
 
 Maintains the backlog and roadmap, runs Scrum ceremonies, and coordinates engineering delivery for multi-chain crypto payments and wallet infrastructure. Defines payment states, settlement criteria, and acceptance criteria for delayed or duplicate payments.
 
@@ -411,16 +411,6 @@ A Go and SvelteKit studio for web and Electron desktop, connecting characters, s
 Link: https://github.com/JienWeng/videoflow-go
 
 Case study: https://jienweng.github.io/projects/videoflow/
-
-### Polymarket binary-pairs arbitrage
-
-Rust Polymarket arbitrage platform, retired Nov 2026.
-
-Status: Retired
-
-Evaluates Polymarket YES–NO pairs after fees and available depth. Includes exposure limits, persistent paper trading, and an activity dashboard.
-
-Case study: https://jienweng.github.io/projects/polyarb/
 
 ### InsightTwin
 

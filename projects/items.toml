@@ -20,19 +20,6 @@ link_label = "View source"
 download_link = "https://github.com/JienWeng/videoflow-go/releases"
 
 [[collection]]
-id = "polyarb"
-list_img = "/img/blog/polyarb/paired-trade.svg"
-list_fit = "contain"
-case_study = "projects/polyarb/"
-case_study_label = "Explore Polymarket binary-pairs arbitrage"
-category = "Web3"
-title = "Polymarket binary-pairs arbitrage"
-subtitle = "Rust Polymarket arbitrage platform, retired Nov 2026."
-content = "Evaluates Polymarket YES–NO pairs after fees and available depth. Includes exposure limits, persistent paper trading, and an activity dashboard."
-status = "Retired"
-source_note = "Source code is not publicly shared."
-
-[[collection]]
 id = "insighttwin"
 case_study = "projects/insighttwin/"
 case_study_label = "Explore InsightTwin"

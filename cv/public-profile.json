@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "https://jienweng.github.io/cv/",
-  "sourceDigest": "353ab2495812b9f4d0c544252812726d41f889ab4c1b0818c0037d43b35b7fce",
+  "sourceDigest": "edf2ab158a92a6d25d67362322fdb12b27a069e12148d3d99982dc12ed32e63d",
   "basics": {
     "name": "Jien Weng Lai",
     "email": "laijienweng@gmail.com",
@@ -16,14 +16,14 @@
   "summary": "Jien Weng, crypto product manager for payments and trading products. Applied maths, quant research, data and ML.",
   "currentFocus": {
     "source": "https://jienweng.github.io/now/",
-    "content": "[Now page](https://nownownow.com/about). Last updated November 30, 2026.\n\n**Product delivery.** At CryptoRails, I maintain the backlog and roadmap, define acceptance criteria, and coordinate engineering delivery for multi-chain payments and wallet infrastructure. My [payment lifecycle note](https://jienweng.github.io/notes/cryptorails-transaction-lifecycle/) explains the decisions behind that work.\n\n**Business systems.** At Quandatics, I work across requirements, design, development, deployment, and support for the [internal CRM](https://jienweng.github.io/blog/quandatics-crm-business-transformation/) connecting sales, project delivery, and finance.\n\n**Teaching.** Separately, I teach and coach learners in data science and machine learning at Quandatics Academy. My [hands-on MLOps tutorial](https://jienweng.github.io/notes/intro-to-mlops-tutorial/) is one public teaching sample.\n\n**Research.** My research-assistant contract at Monash University Malaysia ended in Nov 2026. I worked on wastewater treatment plant prediction with RNNs, Transformers, and Markov chain methods on time-series sensor data.\n\n**Technical consulting.** Supporting ACTBuilder with technical documentation, a knowledge wiki, website maintenance, and Python environment setup.\n\n**Writing.** My [notes](https://jienweng.github.io/notes/) include a nine-part regression series, stochastic modelling, and product decisions. The [Fokker-Planck note](https://jienweng.github.io/notes/fokker_planck_sde/) connects stochastic differential equations with evolving probability distributions.\n\n**Projects.** [VideoFlow](https://jienweng.github.io/projects/videoflow/) is a canvas-based AI video studio for characters, scripts, scenes, image and video generation, and editing. I run a live systematic trading strategy on Polymarket's 5-minute BTC, ETH and SOL markets. It replaced my earlier [Polymarket binary-pairs arbitrage](https://jienweng.github.io/projects/polyarb/) platform, which is now retired. [InsightTwin](https://jienweng.github.io/projects/insighttwin/), the Monash water platform I built, is live and connects CitizenFlood community reporting with wastewater monitoring."
+    "content": "[Now page](https://nownownow.com/about). Last updated December 23, 2026.\n\n**Product delivery.** At CryptoRails, I maintain the backlog and roadmap, define acceptance criteria, and coordinate engineering delivery for multi-chain payments and wallet infrastructure. My [payment lifecycle note](https://jienweng.github.io/notes/cryptorails-transaction-lifecycle/) explains the decisions behind that work.\n\n**Business systems.** At Quandatics, I work across requirements, design, development, deployment, and support for the [internal CRM](https://jienweng.github.io/blog/quandatics-crm-business-transformation/) connecting sales, project delivery, and finance.\n\n**Teaching.** Separately, I teach and coach learners in data science and machine learning at Quandatics Academy. My [hands-on MLOps tutorial](https://jienweng.github.io/notes/intro-to-mlops-tutorial/) is one public teaching sample.\n\n**Research.** My research-assistant contract at Monash University Malaysia ended in Nov 2026. I worked on wastewater treatment plant prediction with RNNs, Transformers, and Markov chain methods on time-series sensor data.\n\n**Technical consulting.** Supporting ACTBuilder with technical documentation, a knowledge wiki, website maintenance, and Python environment setup.\n\n**Writing.** My [notes](https://jienweng.github.io/notes/) include a nine-part regression series, stochastic modelling, and product decisions. The [Fokker-Planck note](https://jienweng.github.io/notes/fokker_planck_sde/) connects stochastic differential equations with evolving probability distributions.\n\n**Projects.** [VideoFlow](https://jienweng.github.io/projects/videoflow/) is a canvas-based AI video studio for characters, scripts, scenes, image and video generation, and editing. [InsightTwin](https://jienweng.github.io/projects/insighttwin/), the Monash water platform I built, is live and connects CitizenFlood community reporting with wastewater monitoring."
   },
   "sections": {
     "Experience": [
       {
         "title": "CryptoRails",
         "date": "Feb 2026 - Present",
-        "subtitle": "Product Manager (Independent Consultant)",
+        "subtitle": "Product Manager",
         "content": "Maintains the backlog and roadmap, runs Scrum ceremonies, and coordinates engineering delivery for multi-chain crypto payments and wallet infrastructure. Defines payment states, settlement criteria, and acceptance criteria for delayed or duplicate payments."
       },
       {
@@ -306,13 +306,6 @@
       "content": "A Go and SvelteKit studio for web and Electron desktop, connecting characters, scripts, scenes, image/video generation, and editing.",
       "link": "https://github.com/JienWeng/videoflow-go",
       "case_study": "projects/videoflow/"
-    },
-    {
-      "title": "Polymarket binary-pairs arbitrage",
-      "subtitle": "Rust Polymarket arbitrage platform, retired Nov 2026.",
-      "status": "Retired",
-      "content": "Evaluates Polymarket YES–NO pairs after fees and available depth. Includes exposure limits, persistent paper trading, and an activity dashboard.",
-      "case_study": "projects/polyarb/"
     },
     {
       "title": "InsightTwin",
