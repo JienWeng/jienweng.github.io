@@ -1,10 +1,10 @@
 +++
 title = "Now"
 description = "Current work in crypto payments, business systems, data science teaching, and independent projects."
-updated = 2026-12-23
+updated = 2026-12-26
 +++
 
-[Now page](https://nownownow.com/about). Last updated December 23, 2026.
+[Now page](https://nownownow.com/about). Last updated December 26, 2026.
 
 **Product delivery.** At CryptoRails, I maintain the backlog and roadmap, define acceptance criteria, and coordinate engineering delivery for multi-chain payments and wallet infrastructure. My [payment lifecycle note](@/notes/cryptorails-transaction-lifecycle.md) explains the decisions behind that work.
 
@@ -12,7 +12,7 @@ updated = 2026-12-23
 
 **Teaching.** Separately, I teach and coach learners in data science and machine learning at Quandatics Academy. My [hands-on MLOps tutorial](@/notes/intro-to-mlops-tutorial.md) is one public teaching sample.
 
-**Research.** My research-assistant contract at Monash University Malaysia ended in Nov 2026. I worked on wastewater treatment plant prediction with RNNs, Transformers, and Markov chain methods on time-series sensor data.
+**Research.** My research-assistant role at Monash University Malaysia ended in Nov 2026. I worked on wastewater treatment plant prediction with RNNs, Transformers, and Markov chain methods on time-series sensor data.
 
 **Technical consulting.** Supporting ACTBuilder with technical documentation, a knowledge wiki, website maintenance, and Python environment setup.
 

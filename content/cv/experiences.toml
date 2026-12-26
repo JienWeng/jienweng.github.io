@@ -13,7 +13,7 @@ title = "Quandatics"
 summary = "Sales, delivery, and finance workflows for an internal CRM."
 date = "Apr 2026 - Present"
 link = "https://quandatics.com"
-subtitle = "Business Transformation Consultant (Contractor)"
+subtitle = "Business Transformation Consultant"
 content = "Maps sales, project delivery, and finance workflows for an internal CRM. Works across requirements, design, development, deployment, and support, including record ownership, approvals, and milestone-to-invoice handovers."
 featured = true
 
@@ -23,7 +23,7 @@ title = "Quandatics Academy"
 summary = "Teaches data science and machine learning."
 date = "Jun 2026 - Present"
 link = "https://academy.quandatics.com"
-subtitle = "Data Science & Machine Learning Trainer (Contractor)"
+subtitle = "Data Science & Machine Learning Trainer"
 content = "Teaches and coaches learners in data science and machine learning."
 featured = true
 
@@ -34,7 +34,7 @@ summary = "Wastewater prediction models and the InsightTwin water platform."
 date = "Dec 2025 - Nov 2026"
 link = "https://www.monash.edu"
 subtitle = "Research Assistant"
-content = "Develops wastewater treatment plant prediction models using RNNs, Transformers, and Markov chain methods on time-series sensor data. Built [InsightTwin](https://insighttwin.page/), the Monash water platform, including the CitizenFlood Android app and operator dashboard."
+content = "Developed wastewater treatment plant prediction models using RNNs, Transformers, and Markov chain methods on time-series sensor data. Built [InsightTwin](https://insighttwin.page/), the Monash water platform, including the CitizenFlood Android app and operator dashboard."
 featured = true
 
 [[collection]]
