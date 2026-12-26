@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "https://jienweng.github.io/cv/",
-  "sourceDigest": "edf2ab158a92a6d25d67362322fdb12b27a069e12148d3d99982dc12ed32e63d",
+  "sourceDigest": "678ea69b2e3927a2f818288b944d70a7bb854adc1a769c917bcda99948ed938d",
   "basics": {
     "name": "Jien Weng Lai",
     "email": "laijienweng@gmail.com",
@@ -16,7 +16,7 @@
   "summary": "Jien Weng, crypto product manager for payments and trading products. Applied maths, quant research, data and ML.",
   "currentFocus": {
     "source": "https://jienweng.github.io/now/",
-    "content": "[Now page](https://nownownow.com/about). Last updated December 23, 2026.\n\n**Product delivery.** At CryptoRails, I maintain the backlog and roadmap, define acceptance criteria, and coordinate engineering delivery for multi-chain payments and wallet infrastructure. My [payment lifecycle note](https://jienweng.github.io/notes/cryptorails-transaction-lifecycle/) explains the decisions behind that work.\n\n**Business systems.** At Quandatics, I work across requirements, design, development, deployment, and support for the [internal CRM](https://jienweng.github.io/blog/quandatics-crm-business-transformation/) connecting sales, project delivery, and finance.\n\n**Teaching.** Separately, I teach and coach learners in data science and machine learning at Quandatics Academy. My [hands-on MLOps tutorial](https://jienweng.github.io/notes/intro-to-mlops-tutorial/) is one public teaching sample.\n\n**Research.** My research-assistant contract at Monash University Malaysia ended in Nov 2026. I worked on wastewater treatment plant prediction with RNNs, Transformers, and Markov chain methods on time-series sensor data.\n\n**Technical consulting.** Supporting ACTBuilder with technical documentation, a knowledge wiki, website maintenance, and Python environment setup.\n\n**Writing.** My [notes](https://jienweng.github.io/notes/) include a nine-part regression series, stochastic modelling, and product decisions. The [Fokker-Planck note](https://jienweng.github.io/notes/fokker_planck_sde/) connects stochastic differential equations with evolving probability distributions.\n\n**Projects.** [VideoFlow](https://jienweng.github.io/projects/videoflow/) is a canvas-based AI video studio for characters, scripts, scenes, image and video generation, and editing. [InsightTwin](https://jienweng.github.io/projects/insighttwin/), the Monash water platform I built, is live and connects CitizenFlood community reporting with wastewater monitoring."
+    "content": "[Now page](https://nownownow.com/about). Last updated December 26, 2026.\n\n**Product delivery.** At CryptoRails, I maintain the backlog and roadmap, define acceptance criteria, and coordinate engineering delivery for multi-chain payments and wallet infrastructure. My [payment lifecycle note](https://jienweng.github.io/notes/cryptorails-transaction-lifecycle/) explains the decisions behind that work.\n\n**Business systems.** At Quandatics, I work across requirements, design, development, deployment, and support for the [internal CRM](https://jienweng.github.io/blog/quandatics-crm-business-transformation/) connecting sales, project delivery, and finance.\n\n**Teaching.** Separately, I teach and coach learners in data science and machine learning at Quandatics Academy. My [hands-on MLOps tutorial](https://jienweng.github.io/notes/intro-to-mlops-tutorial/) is one public teaching sample.\n\n**Research.** My research-assistant role at Monash University Malaysia ended in Nov 2026. I worked on wastewater treatment plant prediction with RNNs, Transformers, and Markov chain methods on time-series sensor data.\n\n**Technical consulting.** Supporting ACTBuilder with technical documentation, a knowledge wiki, website maintenance, and Python environment setup.\n\n**Writing.** My [notes](https://jienweng.github.io/notes/) include a nine-part regression series, stochastic modelling, and product decisions. The [Fokker-Planck note](https://jienweng.github.io/notes/fokker_planck_sde/) connects stochastic differential equations with evolving probability distributions.\n\n**Projects.** [VideoFlow](https://jienweng.github.io/projects/videoflow/) is a canvas-based AI video studio for characters, scripts, scenes, image and video generation, and editing. [InsightTwin](https://jienweng.github.io/projects/insighttwin/), the Monash water platform I built, is live and connects CitizenFlood community reporting with wastewater monitoring."
   },
   "sections": {
     "Experience": [
@@ -29,14 +29,14 @@
       {
         "title": "Quandatics",
         "date": "Apr 2026 - Present",
-        "subtitle": "Business Transformation Consultant (Contractor)",
+        "subtitle": "Business Transformation Consultant",
         "content": "Maps sales, project delivery, and finance workflows for an internal CRM. Works across requirements, design, development, deployment, and support, including record ownership, approvals, and milestone-to-invoice handovers.",
         "link": "https://quandatics.com"
       },
       {
         "title": "Quandatics Academy",
         "date": "Jun 2026 - Present",
-        "subtitle": "Data Science & Machine Learning Trainer (Contractor)",
+        "subtitle": "Data Science & Machine Learning Trainer",
         "content": "Teaches and coaches learners in data science and machine learning.",
         "link": "https://academy.quandatics.com"
       },
@@ -44,7 +44,7 @@
         "title": "Monash University Malaysia",
         "date": "Dec 2025 - Nov 2026",
         "subtitle": "Research Assistant",
-        "content": "Develops wastewater treatment plant prediction models using RNNs, Transformers, and Markov chain methods on time-series sensor data. Built [InsightTwin](https://insighttwin.page/), the Monash water platform, including the CitizenFlood Android app and operator dashboard.",
+        "content": "Developed wastewater treatment plant prediction models using RNNs, Transformers, and Markov chain methods on time-series sensor data. Built [InsightTwin](https://insighttwin.page/), the Monash water platform, including the CitizenFlood Android app and operator dashboard.",
         "link": "https://www.monash.edu"
       },
       {

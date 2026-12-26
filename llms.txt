@@ -31,7 +31,7 @@ Contact: laijienweng@gmail.com
 
 ## Earlier experience
 
-- Monash University Malaysia (Dec 2025 - Nov 2026): Develops wastewater treatment plant prediction models using RNNs, Transformers, and Markov chain methods on time-series sensor data. Built [InsightTwin](https://insighttwin.page/), the Monash water platform, including the CitizenFlood Android app and operator dashboard.
+- Monash University Malaysia (Dec 2025 - Nov 2026): Developed wastewater treatment plant prediction models using RNNs, Transformers, and Markov chain methods on time-series sensor data. Built [InsightTwin](https://insighttwin.page/), the Monash water platform, including the CitizenFlood Android app and operator dashboard.
 - Great Eastern Life Assurance (Oct 2024 - Jan 2025): Worked on data pipelines using Hive SQL in Apache Zeppelin.
 
 ## Education
